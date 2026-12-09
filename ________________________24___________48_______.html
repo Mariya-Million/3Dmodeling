@@ -1,0 +1,1166 @@
+<!DOCTYPE html><html lang="kk"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бірыңғай оқу кеңістігі (24 тақырып · 48 сағат) — БПТК 3D Модельдеу</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6657025bc38459d7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-steel': '#385D8A',
+        'success': '#1B6E3A',
+        'success-container': '#D3F4DC',
+        'on-success-container': '#0B3D1E',
+        'warning': '#7A5400',
+        'warning-container': '#FFDEA6',
+        'on-warning-container': '#422C00',
+        'light-primary': '#1D4571',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#385D8A',
+        'light-on-primary-container': '#BAD6FF',
+        'light-secondary': '#5F6200',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E4EA6B',
+        'light-on-secondary-container': '#656900',
+        'light-tertiary': '#1A4957',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#35616F',
+        'light-on-tertiary-container': '#ADDBEB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FD',
+        'light-on-background': '#1A1C1F',
+        'light-surface': '#F9F9FD',
+        'light-surface-dim': '#DAD9DE',
+        'light-surface-bright': '#F9F9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EEEDF2',
+        'light-surface-container-high': '#E8E8EC',
+        'light-surface-container-highest': '#E2E2E6',
+        'light-on-surface': '#1A1C1F',
+        'light-surface-variant': '#DFE2EC',
+        'light-on-surface-variant': '#43474F',
+        'light-outline': '#737780',
+        'light-outline-variant': '#C3C6D0',
+        'light-inverse-surface': '#2F3034',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#A5C9FC',
+        'dark-primary': '#A5C9FC',
+        'dark-on-primary': '#00315C',
+        'dark-primary-container': '#385D8A',
+        'dark-on-primary-container': '#BAD6FF',
+        'dark-secondary': '#C8CD52',
+        'dark-on-secondary': '#313300',
+        'dark-secondary-container': '#92961E',
+        'dark-on-secondary-container': '#111200',
+        'dark-tertiary': '#A1CDDD',
+        'dark-on-tertiary': '#003642',
+        'dark-tertiary-container': '#35616F',
+        'dark-on-tertiary-container': '#ADDBEB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E2E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393D',
+        'dark-surface-container-lowest': '#0C0E11',
+        'dark-surface-container-low': '#1A1C1F',
+        'dark-surface-container': '#1E2023',
+        'dark-surface-container-high': '#282A2D',
+        'dark-surface-container-highest': '#333538',
+        'dark-on-surface': '#E2E2E6',
+        'dark-surface-variant': '#43474F',
+        'dark-on-surface-variant': '#C3C6D0',
+        'dark-outline': '#8D9199',
+        'dark-outline-variant': '#43474F',
+        'dark-inverse-surface': '#E2E2E6',
+        'dark-inverse-on-surface': '#2F3034',
+        'dark-inverse-primary': '#3B608D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Exo 2"', 'sans-serif'],
+        'headline': ['"Exo 2"', 'sans-serif'],
+        'title': ['"Exo 2"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Ubuntu"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@600;700&amp;family=Ubuntu:wght@400;500;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top App Shell Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-3 flex flex-wrap items-center justify-between gap-gutter-md">
+        <!-- Brand Mark -->
+        <div class="flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7xYsUrMuKDubB2pPXC4RBamPrPwFW6tlS76O_jqj-16kmm6aQSiLuwwd2_5AfjJPx9tzHbUIlZmFbVAPSKWqUNjZugMxl9e_6CHcYt_YTsTY9VcVq4OKvnzdoAzUhDOQkLhJZIgUVc8wAzJMej6-vS3sK9v1JTz_jKVZoCtRvh5Fh88r3xsLq06ohaV6p5mgnpPXzQG3GjfeyAuSQfZmFDJxLBQszyDO-5hZeSHKBIufPuyRILGZajXI" alt="Бейнеу политехникалық колледжі логотипі" class="h-10 w-auto object-contain" data-stitch-original-src="6e2ff7eb45310648===../../uploads/image-8aad44.png">
+          <div class="hidden sm:block h-7 w-px bg-light-outline-variant" aria-hidden="true"></div>
+          <div class="hidden sm:flex flex-col">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Үшөлшемді объекттерді модельдеу</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Blender 4.2 LTS · 48 сағат · 24 тақырып</span>
+          </div>
+        </div>
+
+        <!-- Teacher Profile & Grading Lock -->
+        <div class="flex items-center gap-gutter-md">
+          <button id="grading-lock-btn" type="button" onclick="toggleGradingVisibility()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-low text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+            <span id="grading-lock-icon" class="material-symbols-outlined text-body-md shrink-0" aria-hidden="true">lock</span>
+            <span id="grading-lock-label" data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">Бағалауды ашу</span>
+          </button>
+
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span data-design-text-token="label-md" class="font-label text-label-md">МҚ</span>
+            </div>
+            <div class="hidden sm:flex flex-col">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Мұрат Қайратұлы</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Арнайы пән оқытушысы</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main 1-Page Unified Workspace -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- Left Rail (4 cols): 24 Topics (48 Hours) Syllabus List -->
+      <aside class="lg:col-span-4 rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col overflow-hidden">
+        <div class="p-gutter-md border-b border-light-outline-variant flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h1 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Пән тақырыптары</h1>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-0.5 rounded-full bg-light-surface-container-high border border-light-outline-variant text-light-primary tabular-nums shrink-0">
+              24 тақырып · 48 сағ
+            </span>
+          </div>
+
+          <!-- Search Topics -->
+          <div class="relative">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+            <input type="search" id="topic-search" oninput="renderTopicList()" placeholder="Тақырыпты іздеу (Т-01...Т-24)" aria-label="Тақырыпты іздеу" class="w-full pl-9 pr-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-0">
+          </div>
+
+          <!-- Teacher: Add New Topic & Import File Buttons -->
+          <div class="flex items-center gap-gutter-sm">
+            <button id="add-topic-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openNewTopicEditor()" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">add</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">Жаңа тақырып</span>
+            </button>
+
+            <label class="shrink-0 inline-flex items-center justify-center gap-1 px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low cursor-pointer transition-colors duration-state-change ease-state-change" title="Тақырыптар тізімін файлдан жүктеу (.txt, .csv)">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">upload_file</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">Файл</span>
+              <input type="file" accept=".txt,.csv" class="hidden" onchange="importTopicsFromFile(this)">
+            </label>
+          </div>
+        </div>
+
+        <!-- Scrollable 24-Topic List -->
+        <div id="topic-list" class="divide-y divide-light-outline-variant max-h-[680px] overflow-y-auto">
+          <!-- Populated dynamically with all 24 topics -->
+        </div>
+      </aside>
+
+      <!-- Right Workspace (8 cols): Theory + Practical + Grading + Teacher Editor on 1 Page -->
+      <section class="lg:col-span-8 flex flex-col gap-gutter-lg">
+
+        <!-- Selected Topic Banner -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-1">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span data-design-text-token="label-sm" id="active-code" class="font-label text-label-sm px-2.5 py-0.5 rounded-sm bg-light-surface-container text-light-primary tabular-nums">
+                  Т-01 · 2 САҒАТ
+                </span>
+                <span id="active-status-badge" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container tabular-nums">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">95 / 100 балл</span>
+                </span>
+              </div>
+              <h2 data-design-text-token="headline-md" id="active-title" class="font-headline text-headline-md text-light-on-surface mt-1">
+                Blender бағдарламасының интерфейсі және 3D кеңістіктегі навигация
+              </h2>
+            </div>
+
+            <!-- Teacher Edit / Upload Toggle -->
+            <button id="edit-topic-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="toggleTeacherEditor()" class="inline-flex shrink-0 items-center justify-center gap-1.5 px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">edit_note</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Материалды өңдеу</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Teacher Authoring & Upload Panel (Shown when Teacher clicks Edit or Add Topic) -->
+        <article id="teacher-editor-panel" class="hidden p-gutter-lg rounded-md bg-light-surface-container-low border border-light-primary shadow-sm flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <h3 data-design-text-token="title-lg" id="editor-heading" class="font-headline text-title-lg text-light-primary">
+              Тақырып пен материалды өңдеу / жүктеу
+            </h3>
+            <button type="button" onclick="closeTeacherEditor()" aria-label="Өңдеу панелін жабу" class="p-1 rounded text-light-on-surface-variant hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md">
+            <div class="md:col-span-9 flex flex-col gap-1">
+              <label for="edit-title-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Тақырып атауы</label>
+              <input id="edit-title-input" type="text" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md">
+            </div>
+            <div class="md:col-span-3 flex flex-col gap-1">
+              <label for="edit-hours-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Сағат саны</label>
+              <input id="edit-hours-input" type="number" min="1" max="8" value="2" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md tabular-nums">
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <label for="edit-theory-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Теориялық материал мәтіні</label>
+              <button type="button" onclick="generateTheoryWithAI()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded border border-light-primary bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-body-md shrink-0" aria-hidden="true">auto_awesome</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm whitespace-nowrap">ЖИ арқылы құру</span>
+              </button>
+            </div>
+            <textarea id="edit-theory-input" rows="4" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md"></textarea>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-1">
+              <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary cursor-pointer hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">upload_file</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Дәріс файлын жүктеу (.pdf, .docx)</span>
+                <input type="file" class="hidden" onchange="updateTheoryFileName(this)">
+              </label>
+              <span id="edit-theory-file-label" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Ағымдағы файл: T01_Lekciya.pdf</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <label for="edit-practical-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Практикалық тапсырма шарты</label>
+              <button type="button" onclick="generatePracticalWithAI()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded border border-light-primary bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-body-md shrink-0" aria-hidden="true">auto_awesome</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm whitespace-nowrap">ЖИ арқылы құру</span>
+              </button>
+            </div>
+            <textarea id="edit-practical-input" rows="3" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md"></textarea>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-1">
+              <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary cursor-pointer hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">attach_file</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Үлгі файл жүктеу (.blend, .png)</span>
+                <input type="file" class="hidden" onchange="updatePracticalFileName(this)">
+              </label>
+              <span id="edit-practical-file-label" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Үлгі файл: T01_Starter.blend</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <button type="button" onclick="closeTeacherEditor()" class="px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Бас тарту</span>
+            </button>
+            <button type="button" onclick="saveTopicEdits()" class="inline-flex items-center gap-1.5 px-gutter-lg py-2 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">save</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Сақтау және жариялау</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 1. Теориялық материал (Always visible on the same 1 page) -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">menu_book</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">1. Теориялық материал</h3>
+            </div>
+            <button type="button" class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1 rounded border border-light-outline-variant bg-light-surface-container-low text-light-primary hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-body-md shrink-0" aria-hidden="true">download</span>
+              <span id="theory-file-btn" data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">T01_Lekciya.pdf</span>
+            </button>
+          </header>
+
+          <p id="theory-content" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface leading-relaxed text-pretty">
+            Blender 4.2 бағдарламасының негізгі жұмыс аймағы төрт басты панельден тұрады: 3D Viewport (модельдеу кеңістігі), Outliner (сахнадағы нысандар иерархиясы), Properties (қасиеттер мен модификаторлар) және Timeline. Тышқанның ортаңғы батырмасы арқылы көріністі айналдыру, Shift + ортаңғы батырма арқылы жылжыту және Numpad 1/3/7 пернелерімен ортогональ проекцияларға өту орындалады.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Негізгі пернелер:</span>
+            <kbd id="theory-shortcuts" data-design-text-token="label-sm" class="font-label text-label-sm px-2 py-0.5 rounded-sm bg-light-surface-container text-light-primary">MMB · Shift+MMB · Numpad 1/3/7 · G / R / S</kbd>
+          </div>
+        </article>
+
+        <!-- 2. Практикалық тапсырма + Тапсыру / Бағалау (Always visible on the same 1 page) -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-tertiary" aria-hidden="true">view_in_ar</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">2. Практикалық тапсырма</h3>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md px-2.5 py-0.5 rounded-full bg-light-surface-container-high border border-light-outline-variant text-light-primary tabular-nums">
+                Ең жоғары: 100 балл
+              </span>
+              <button id="ai-guide-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="toggleAiGuide()" class="shrink-0 inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded border border-light-primary bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">auto_awesome</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">ЖИ-дан нұсқаулық алу</span>
+              </button>
+            </div>
+          </header>
+
+          <p id="practical-content" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+            Shift + A мәзірі арқылы Cube, Cylinder және Cone примитивтерін қосып, G (жылжыту), R (бұру) және S (масштабтау) пернелерін қолдана отырып қарапайым геометриялық мұнара композициясын құрастырыңыз. Барлық нысандарды Outliner панелінде дұрыс атап, .blend файлын тапсырыңыз.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm p-3 rounded bg-light-surface-container-low border border-light-outline-variant">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">folder_zip</span>
+              <span id="practical-file-name" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Үлгі файл: T01_Starter.blend</span>
+            </div>
+            <button type="button" class="text-light-primary hover:underline">
+              <span data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">Жүктеп алу</span>
+            </button>
+          </div>
+
+          <!-- AI Step-by-Step Guide Panel (Toggled by ЖИ-дан нұсқаулық алу) -->
+          <div id="ai-guide-panel" class="hidden flex-col gap-gutter-md p-gutter-md rounded-md bg-light-surface-container-low border border-light-primary">
+            <div class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-2">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">auto_awesome</span>
+                <h4 data-design-text-token="title-md" id="ai-guide-title" class="font-body text-title-md text-light-primary">
+                  ЖИ-көмекші: Тапсырманы орындау нұсқаулығы
+                </h4>
+              </div>
+              <button type="button" onclick="toggleAiGuide()" aria-label="Нұсқаулықты жабу" class="p-1 rounded text-light-on-surface-variant hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+              </button>
+            </div>
+
+            <ol id="ai-guide-steps" class="flex flex-col gap-2 list-decimal list-inside">
+              <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Blender 4.2 бағдарламасын ашып, бастапқы текшені X пернесімен өшіріңіз немесе негіз ретінде қалдырыңыз.</li>
+              <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Shift + A арқылы қажетті примитивтерді қосып, G / R / S пернелерімен орналастырыңыз.</li>
+              <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Дайын модельді тексеріп, Ctrl + S арқылы .blend форматында сақтаңыз.</li>
+            </ol>
+
+            <div id="ai-custom-answer" class="hidden p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <p id="ai-custom-answer-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface"></p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm pt-1">
+              <input type="text" id="ai-question-input" placeholder="Мысалы: Жиектерді қалай тегістеймін?" aria-label="ЖИ-ға қосымша сұрақ" class="flex-1 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-0">
+              <button type="button" onclick="askAiQuestion()" class="shrink-0 inline-flex items-center justify-center gap-1.5 px-gutter-md py-1.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">send</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">Нұсқау сұрау</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Per-Topic Editable Grading Criteria Table -->
+          <div id="criteria-section" class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">fact_check</span>
+                <h4 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">
+                  Тақырыпты бағалау критерийлері
+                </h4>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span id="criteria-total-badge" data-design-text-token="label-md" class="font-label text-label-md px-2.5 py-0.5 rounded-full bg-light-surface-container-high border border-light-outline-variant text-light-primary tabular-nums">
+                  Барлығы: 100 балл
+                </span>
+                <button type="button" onclick="addCriteriaRow()" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-body-md shrink-0" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm whitespace-nowrap">Критерий қосу</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto border border-light-outline-variant rounded">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <th class="px-3 py-2 font-label text-label-md text-light-on-surface-variant w-10"><span data-design-text-token="label-md">№</span></th>
+                    <th class="px-3 py-2 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Критерий атауы</span></th>
+                    <th class="px-3 py-2 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Сипаттамасы</span></th>
+                    <th class="px-3 py-2 font-label text-label-md text-light-on-surface-variant w-24"><span data-design-text-token="label-md">Балл</span></th>
+                    <th class="px-3 py-2 font-label text-label-md text-light-on-surface-variant w-14"><span data-design-text-token="label-md">Өшіру</span></th>
+                  </tr>
+                </thead>
+                <tbody id="criteria-tbody" class="divide-y divide-light-outline-variant">
+                  <!-- Populated dynamically per topic -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Teacher Per-Topic Grading Block (PIN-Protected for Local Use) -->
+          <div id="teacher-grading-box" class="flex flex-col gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+            <!-- Locked State (Default: hidden from students) -->
+            <div id="grading-locked-bar" class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">lock</span>
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Бағалау журналы студенттерден жасырылған</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Ашу үшін оқытушы PIN-кодын енгізіңіз (әдепкі: 1234)</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-sm shrink-0">
+                <input type="password" id="grading-pin-input" placeholder="PIN-код" aria-label="Оқытушы PIN-коды" class="w-28 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md tabular-nums">
+                <button type="button" onclick="unlockGrading()" class="shrink-0 inline-flex items-center gap-1 px-gutter-md py-1.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">Ашу</span>
+                </button>
+              </div>
+            </div>
+            <span id="grading-pin-error" data-design-text-token="body-sm" class="hidden font-body text-body-sm text-light-error">
+              PIN-код қате. Әдепкі код: 1234
+            </span>
+
+            <!-- Unlocked State (Revealed after PIN) -->
+            <div id="grading-unlocked-content" class="hidden flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <h4 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">
+                  Осы тақырып бойынша студенттерді бағалау (ВТ-21)
+                </h4>
+                <div class="flex items-center gap-gutter-sm">
+                  <span id="grade-saved-msg" data-design-text-token="label-md" class="hidden font-label text-label-md text-success">Бағалар сақталды</span>
+                  <button type="button" onclick="lockGrading()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-on-surface">
+                    <span class="material-symbols-outlined text-body-md shrink-0" aria-hidden="true">visibility_off</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm whitespace-nowrap">Жасыру</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="overflow-x-auto border border-light-outline-variant rounded">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                      <th class="px-3 py-2 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Студент</span></th>
+                      <th class="px-3 py-2 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Жіберілген файл</span></th>
+                      <th class="px-3 py-2 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Балл (0–100)</span></th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-light-outline-variant">
+                    <tr>
+                      <td class="px-3 py-2"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Айдана Серікқызы</span></td>
+                      <td class="px-3 py-2"><span data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">task_work_aidana.blend</span></td>
+                      <td class="px-3 py-2"><input type="number" min="0" max="100" value="95" aria-label="Айдана Серікқызы балы" class="w-16 px-2 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md tabular-nums"></td>
+                    </tr>
+                    <tr>
+                      <td class="px-3 py-2"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Нұрсұлтан Бекжан</span></td>
+                      <td class="px-3 py-2"><span data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">nursultan_3d.blend</span></td>
+                      <td class="px-3 py-2"><input type="number" min="0" max="100" value="88" aria-label="Нұрсұлтан Бекжан балы" class="w-16 px-2 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md tabular-nums"></td>
+                    </tr>
+                    <tr>
+                      <td class="px-3 py-2"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Диана Маратқызы</span></td>
+                      <td class="px-3 py-2"><span data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">diana_model.blend</span></td>
+                      <td class="px-3 py-2"><input type="number" min="0" max="100" value="96" aria-label="Диана Маратқызы балы" class="w-16 px-2 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md tabular-nums"></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="flex justify-end">
+                <button type="button" onclick="document.getElementById(&#39;grade-saved-msg&#39;).classList.remove(&#39;hidden&#39;)" class="shrink-0 inline-flex items-center gap-1.5 px-gutter-lg py-2 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container">
+                  <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">done_all</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Бағаларды сақтау</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Интерактивті тапсырмалар мен ойындар (Teacher Builder) -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">sports_esports</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">3. Интерактивті тапсырмалар мен ойындар</h3>
+            </div>
+            <button type="button" onclick="toggleGameBuilder()" class="shrink-0 inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">add_circle</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">Жаңа ойын құрастыру</span>
+            </button>
+          </header>
+
+          <!-- Teacher Game Builder Form (Toggled) -->
+          <div id="game-builder-panel" class="hidden flex-col gap-gutter-md p-gutter-md rounded-md bg-light-surface-container-low border border-light-primary">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-2">
+              <h4 data-design-text-token="title-md" class="font-body text-title-md text-light-primary">
+                Интерактивті ойын / тапсырма конструкторы
+              </h4>
+              <button type="button" onclick="toggleGameBuilder()" aria-label="Конструкторды жабу" class="p-1 rounded text-light-on-surface-variant hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-1">
+                <label for="game-type-select" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Ойын немесе тапсырма түрі</label>
+                <select id="game-type-select" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md">
+                  <option value="Сәйкестендіру ойыны">Сәйкестендіру ойыны (Перне — Қызмет)</option>
+                  <option value="Викторина ойыны">Викторина (Бір дұрыс жауап)</option>
+                  <option value="Блиц-ойын (Дұрыс/Бұрыс)">Блиц-ойын (Дұрыс / Бұрыс)</option>
+                  <option value="Терминдер пазлы">3D терминдер пазлы</option>
+                </select>
+              </div>
+              <div class="flex flex-col gap-1">
+                <label for="game-title-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Ойын атауы</label>
+                <input id="game-title-input" type="text" placeholder="Мысалы: Edit Mode пернелер сайысы" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-1">
+                <label for="game-question-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Сұрақ немесе тапсырма шарты</label>
+                <input id="game-question-input" type="text" placeholder="Мысалы: Жиекті бөлу (Loop Cut) пернесі?" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md">
+              </div>
+              <div class="flex flex-col gap-1">
+                <label for="game-answer-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Дұрыс жауап / Жұп</label>
+                <input id="game-answer-input" type="text" placeholder="Мысалы: Ctrl + R" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md">
+              </div>
+            </div>
+
+            <div class="flex justify-end gap-gutter-sm">
+              <button type="button" onclick="toggleGameBuilder()" class="px-gutter-md py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container">
+                <span data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">Бас тарту</span>
+              </button>
+              <button type="button" onclick="addInteractiveGame()" class="inline-flex items-center gap-1.5 px-gutter-lg py-1.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">check</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">Тақырыпқа қосу</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Interactive Games List -->
+          <div id="interactive-games-list" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+            <div class="h-full flex flex-col justify-between gap-gutter-sm p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">СӘЙКЕСТЕНДІРУ ОЙЫНЫ</span>
+                <h4 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Blender жылдам пернелері</h4>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">G, R, S, Ctrl+B пернелерін қызметімен сәйкестендіру.</p>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">5 сұрақ</span>
+                <button type="button" onclick="alert(&#39;Ойын студенттерге ашық!&#39;)" class="text-light-primary hover:underline">
+                  <span data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">Ойнап көру</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="h-full flex flex-col justify-between gap-gutter-sm p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary">ВИКТОРИНА ОЙЫНЫ</span>
+                <h4 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">3D кеңістік және панельдер</h4>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Viewport, Outliner және Properties бойынша жылдам тест.</p>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">8 сұрақ</span>
+                <button type="button" onclick="alert(&#39;Викторина студенттерге ашық!&#39;)" class="text-light-primary hover:underline">
+                  <span data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">Ойнап көру</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest mt-gutter-lg">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+          © 2026 Бейнеу политехникалық колледжі · «Үшөлшемді объекттерді модельдеу» (48 сағат / 24 тақырып)
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+          BLENDER 4.2 LTS · КМ 04
+        </span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // 24 Topics (2 hours each = 48 hours total)
+    const topics = [
+      { id: 1, code: 'Т-01', hours: 2, title: 'Blender интерфейсі және 3D навигация', status: '95 / 100', statusType: 'success', shortcuts: 'MMB · Shift+MMB · Numpad 1/3/7', theoryFile: 'T01_Lekciya.pdf', practicalFile: 'T01_Starter.blend', theory: 'Blender 4.2 бағдарламасының негізгі жұмыс аймағы төрт басты панельден тұрады: 3D Viewport, Outliner, Properties және Timeline. Тышқанның ортаңғы батырмасы арқылы көріністі айналдыру және ортогональ проекцияларға өту қарастырылады.', practical: 'Shift + A мәзірі арқылы Cube, Cylinder және Cone примитивтерін қосып, G, R, S пернелерімен қарапайым геометриялық мұнара композициясын құрастырыңыз.' },
+      { id: 2, code: 'Т-02', hours: 2, title: 'Примитив объекттер және трансформациялар', status: '90 / 100', statusType: 'success', shortcuts: 'G · R · S · X/Y/Z', theoryFile: 'T02_Lekciya.pdf', practicalFile: 'T02_Primitives.blend', theory: '3D кеңістіктегі X, Y, Z осьтері бойынша дәл жылжыту, бұру және масштабтау тәсілдері. Жергілікті (Local) және жаһандық (Global) координаттар жүйесінің айырмашылығы.', practical: 'Берілген сызба өлшемдері бойынша 5 түрлі примитивтен үстел мен орындықтың базалық сұлбасын жинаңыз.' },
+      { id: 3, code: 'Т-03', hours: 2, title: 'Edit Mode: Төбелер, қырлар және беттер', status: '88 / 100', statusType: 'success', shortcuts: 'Tab · 1/2/3 · E · I', theoryFile: 'T03_Lekciya.pdf', practicalFile: 'T03_EditMode.blend', theory: 'Объект режимінен (Object Mode) өңдеу режиміне (Edit Mode) өту. Vertex (1), Edge (2) және Face (3) элементтерін таңдау, Extrude (E) және Inset (I) амалдары.', practical: 'Бір текшеден Extrude және Inset құралдарын қолданып қарапайым механикалық қорап корпусын модельдеңіз.' },
+      { id: 4, code: 'Т-04', hours: 2, title: 'Loop Cut, Bevel және жиектерді өңдеу', status: 'Тексерілуде', statusType: 'warning', shortcuts: 'Ctrl+R · Ctrl+B · K', theoryFile: 'T04_Lekciya.pdf', practicalFile: 'T04_Bevel.blend', theory: 'Полигоналды торға қосымша қима сақиналарын (Loop Cut) енгізу, Knife (K) құралымен кесу және Bevel (Ctrl+B) арқылы фаска жасау.', practical: 'Техникалық бөлшек жиектеріне 3 сегментті Bevel беріп, тегіс жарық шағылысын алыңыз.' },
+      { id: 5, code: 'Т-05', hours: 2, title: 'Топология негіздері және таза тор (Quad Mesh)', status: 'Белсенді', statusType: 'neutral', shortcuts: 'F · M · J · Alt+Click', theoryFile: 'T05_Lekciya.pdf', practicalFile: 'T05_Topology.blend', theory: 'Төртбұрышты (Quad) полигондардың маңызы, N-gon және үшбұрыштардан туындайтын артефактілерді болдырмау әдістері.', practical: 'Берілген ақаулы 3D торды таза квад-топологияға келтіріп, артық төбелерді Merge (M) арқылы біріктіріңіз.' },
+      { id: 6, code: 'Т-06', hours: 2, title: 'Mirror және Array модификаторлары', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'Ctrl+A · Alt+D', theoryFile: 'T06_Lekciya.pdf', practicalFile: 'T06_Modifiers1.blend', theory: 'Симметриялы бөлшектерді Mirror модификаторы арқылы жасау, Clipping параметрі және Array арқылы қайталанатын массивтер құру.', practical: 'Mirror және Array (Object Offset) көмегімен 12 тісті шестерня моделін құрастырыңыз.' },
+      { id: 7, code: 'Т-07', hours: 2, title: 'Subdivision Surface және Shade Smooth', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'Ctrl+1/2/3 · Shift+E', theoryFile: 'T07_Lekciya.pdf', practicalFile: 'T07_Subdiv.blend', theory: 'Subdivision Surface тегістеу алгоритмі, тірек қырларын (Supporting Loops) қосу және Edge Crease басқаруы.', practical: 'Тегіс формалы өнеркәсіптік шәйнек немесе корпус моделін Subdivision Surface арқылы жасаңыз.' },
+      { id: 8, code: 'Т-08', hours: 2, title: 'Boolean операциялары және Hard-Surface', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'Ctrl+Shift+B', theoryFile: 'T08_Lekciya.pdf', practicalFile: 'T08_Boolean.blend', theory: 'Difference, Union, Intersect операциялары арқылы тесіктер мен ойықтар жасау және Boolean соңынан торды тазалау.', practical: 'Қақпақ пен фланец бөлшегінде 6 бекіту тесігін Boolean модификаторымен орындаңыз.' },
+      { id: 9, code: 'Т-09', hours: 2, title: 'Bezier қисықтарымен модельдеу', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'V · Alt+C · E', theoryFile: 'T09_Lekciya.pdf', practicalFile: 'T09_Bezier.blend', theory: 'Bezier Curve түйін түрлері (Aligned, Vector, Free), Bevel Depth және Taper объекттері арқылы құбырлы пішіндер жасау.', practical: 'Өнеркәсіптік құбыр торабы мен кабель трассасын Bezier қисықтарымен модельдеңіз.' },
+      { id: 10, code: 'Т-10', hours: 2, title: 'NURBS беттері және Screw модификаторы', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'Shift+A · Screw', theoryFile: 'T10_Lekciya.pdf', practicalFile: 'T10_NURBS.blend', theory: 'Айналу денелерін профиль сызығы арқылы Screw модификаторымен немесе NURBS беттерімен құрастыру.', practical: 'Бұрандалы болт пен ваза моделін профильдік айналу әдісімен жасаңыз.' },
+      { id: 11, code: 'Т-11', hours: 2, title: 'Сызба (Reference) бойынша модельдеу', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'Shift+A -> Image', theoryFile: 'T11_Lekciya.pdf', practicalFile: 'T11_Reference.blend', theory: 'Алдыңғы, бүйір және үстіңгі проекцияларға техникалық сызба суреттерін (Reference Image) орналастыру және масштабтау.', practical: 'Берілген екі проекциялық сызба бойынша кронштейн бөлшегін дәл өлшемде модельдеңіз.' },
+      { id: 12, code: 'Т-12', hours: 2, title: 'Пропорционалды өңдеу (Proportional Editing)', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'O · Mouse Wheel', theoryFile: 'T12_Lekciya.pdf', practicalFile: 'T12_Proportional.blend', theory: 'Органикалық және иілгіш беттерді O пернесі арқылы радиустық әсер ету қисықтарымен деформациялау.', practical: 'Жер бедері (ландшафт) мен толқынды сәулеттік шатыр моделін жасаңыз.' },
+      { id: 13, code: 'Т-13', hours: 2, title: 'Аралық бақылау: Күрделі бөлшекті жинау', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'Ctrl+J · Ctrl+P', theoryFile: 'T13_Lekciya.pdf', practicalFile: 'T13_Midterm.blend', theory: 'Бірнеше бөлшектен тұратын жинақ бірлігін (Assembly) коллекцияларға бөлу және Parent-Child байланысын орнату.', practical: '1–12 тақырыптарды қорытындылап, редуктор немесе станок торабының 3D моделін тапсырыңыз.' },
+      { id: 14, code: 'Т-14', hours: 2, title: 'Цифрлық мүсіндеу (Sculpting) негіздері', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'Ctrl+Tab -> Sculpt', theoryFile: 'T14_Lekciya.pdf', practicalFile: 'T14_Sculpt.blend', theory: 'Dyntopo, Remesh және негізгі қылқаламдар (Grab, Clay Strips, Smooth, Crease) арқылы форма қалыптастыру.', practical: 'Тас немесе сәндік бедерлі панельдің мүсіндік моделін жасаңыз.' },
+      { id: 15, code: 'Т-15', hours: 2, title: 'Ретопология және Shrinkwrap', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'Snap: Face · Shrinkwrap', theoryFile: 'T15_Lekciya.pdf', practicalFile: 'T15_Retopo.blend', theory: 'Жоғары полигоналды (High-Poly) модель бетіне жеңіл ойын/инженерлік торды (Low-Poly) түсіру.', practical: 'Алдыңғы тақырыптағы мүсінге таза Low-Poly ретопология орындаңыз.' },
+      { id: 16, code: 'Т-16', hours: 2, title: 'UV-жайма (UV Unwrapping) және тігістер', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'U · Mark Seam', theoryFile: 'T16_Lekciya.pdf', practicalFile: 'T16_UV.blend', theory: '3D торды 2D жазықтыққа жаю принциптері, Mark Seam арқылы тігістерді дұрыс орналастыру және Texel Density.', practical: 'Техникалық жәшіктің UV-жаймасын бұрмаланусыз (Checker Texture тексерісімен) жасаңыз.' },
+      { id: 17, code: 'Т-17', hours: 2, title: 'Материалдар: Principled BSDF шейдері', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'Shader Editor · Shift+A', theoryFile: 'T17_Lekciya.pdf', practicalFile: 'T17_Materials.blend', theory: 'Base Color, Metallic, Roughness, Specular және IOR физикалық параметрлері арқылы шынайы материалдар жасау.', practical: 'Металл, хром, күңгірт пластик және шыны материалдарынан 4 үлгі шар (Shader Ball) баптаңыз.' },
+      { id: 18, code: 'Т-18', hours: 2, title: 'Түйінді шейдерлер (Procedural Nodes)', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'Noise · ColorRamp · Bump', theoryFile: 'T18_Lekciya.pdf', practicalFile: 'T18_Nodes.blend', theory: 'Noise, Voronoi, Wave текстура түйіндерін ColorRamp және Bump-пен байланыстырып процедуралық беттер құру.', practical: 'Сыртқы суретсіз тек түйіндер арқылы тот басқан металл мен ағаш текстурасын жасаңыз.' },
+      { id: 19, code: 'Т-19', hours: 2, title: 'PBR текстура карталарын қосу', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'Ctrl+Shift+T (Node Wrangler)', theoryFile: 'T19_Lekciya.pdf', practicalFile: 'T19_PBR.blend', theory: 'Albedo, Roughness, Metallic және Normal карталарын UV-жаймаға дұрыс жалғау (Non-Color Data ережесі).', practical: 'Т-16 тақырыбындағы UV-жаймаға дайын PBR текстура жинағын қолданып рендер жасаңыз.' },
+      { id: 20, code: 'Т-20', hours: 2, title: 'Текстуралық пісіру (Texture Baking)', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'Cycles -> Bake', theoryFile: 'T20_Lekciya.pdf', practicalFile: 'T20_Baking.blend', theory: 'High-Poly модельдің детализациясын (Normal, Ambient Occlusion) Low-Poly модельге көшіру процесі.', practical: 'Normal Map картасын пісіріп, Low-Poly бөлшекке қолданыңыз.' },
+      { id: 21, code: 'Т-21', hours: 2, title: 'Студиялық жарықтандыру және HDRI', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'Area Light · World HDRI', theoryFile: 'T21_Lekciya.pdf', practicalFile: 'T21_Lighting.blend', theory: 'Үш нүктелі жарықтандыру схемасы (Key, Fill, Rim), жарық температурасы және HDRI панорамалары.', practical: 'Өнеркәсіптік бөлшекті 3 нүктелі студиялық жарықпен айқын силуэт шығатындай етіп жарықтандырыңыз.' },
+      { id: 22, code: 'Т-22', hours: 2, title: 'Камера баптаулары және композиция', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'Numpad 0 · Ctrl+Alt+0 · DOF', theoryFile: 'T22_Lekciya.pdf', practicalFile: 'T22_Camera.blend', theory: 'Фокустық қашықтық (Focal Length), тереңдік өткірлігі (Depth of Field) және кадрдағы үштен бір ережесі.', practical: 'Негізгі модельге 50мм және 85мм линзамен 2 түрлі ракурс камерасын орнатыңыз.' },
+      { id: 23, code: 'Т-23', hours: 2, title: 'Cycles және Eevee рендер қозғалтқыштары', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'F12 · Denoise · Samples', theoryFile: 'T23_Lekciya.pdf', practicalFile: 'T23_Render.blend', theory: 'Сэмпл саны, Denoising, жарық серпілістері (Light Paths) және Compositor-да түс коррекциясы.', practical: '1920×1080 өлшемінде шусыз (Denoised) финалдық PNG рендер алыңыз.' },
+      { id: 24, code: 'Т-24', hours: 2, title: 'Қорытынды жобаны қорғау және презентация', status: 'Жоспарланған', statusType: 'neutral', shortcuts: 'Turntable · File -> External Data', theoryFile: 'T24_Lekciya.pdf', practicalFile: 'T24_FinalProject.blend', theory: 'Жоба файлдарын жинақтау (Pack Resources), 360° айналмалы көрініс және қорғау талаптары.', practical: 'Толық 3D сахнаны, текстураланған .blend жобасын және 3 ракурстық рендерді қорытынды бағалауға тапсырыңыз.' }
+    ];
+
+    let activeTopicId = 1;
+    let currentRole = 'student';
+    let isCreatingNew = false;
+
+    let pendingTheoryFile = '';
+    let pendingPracticalFile = '';
+
+    function renumberTopics() {
+      topics.forEach((t, i) => {
+        t.code = `Т-${String(i + 1).padStart(2, '0')}`;
+      });
+    }
+
+    function moveTopic(index, direction, event) {
+      if (event) event.stopPropagation();
+      const targetIndex = index + direction;
+      if (targetIndex < 0 || targetIndex >= topics.length) return;
+      const temp = topics[index];
+      topics[index] = topics[targetIndex];
+      topics[targetIndex] = temp;
+      renumberTopics();
+      renderTopicList();
+      selectTopic(activeTopicId);
+    }
+
+    function editTopicById(id, event) {
+      if (event) event.stopPropagation();
+      selectTopic(id);
+      const panel = document.getElementById('teacher-editor-panel');
+      isCreatingNew = false;
+      const t = topics.find((item) => item.id === id);
+      if (t) populateEditor(t);
+      panel.classList.remove('hidden');
+      panel.classList.add('flex');
+      panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function importTopicsFromFile(input) {
+      const file = input.files && input.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        const lines = String(e.target.result || '').split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+        lines.forEach((line) => {
+          const newId = Date.now() + Math.floor(Math.random() * 1000);
+          topics.push({
+            id: newId,
+            code: `Т-${String(topics.length + 1).padStart(2, '0')}`,
+            hours: 2,
+            title: line,
+            status: 'Жүктелді',
+            statusType: 'neutral',
+            shortcuts: 'Blender 4.2',
+            theoryFile: `${file.name}`,
+            practicalFile: 'Starter.blend',
+            theory: `${line} тақырыбы бойынша дәріс материалы.`,
+            practical: `${line} тақырыбы бойынша практикалық тапсырма.`
+          });
+        });
+        renumberTopics();
+        renderTopicList();
+      };
+      reader.readAsText(file);
+    }
+
+    function renderTopicList() {
+      const list = document.getElementById('topic-list');
+      const query = document.getElementById('topic-search').value.trim().toLowerCase();
+      list.innerHTML = '';
+
+      topics.forEach((t, idx) => {
+        if (query && !t.title.toLowerCase().includes(query) && !t.code.toLowerCase().includes(query)) return;
+        const isActive = t.id === activeTopicId;
+        const row = document.createElement('div');
+        row.setAttribute('role', 'button');
+        row.setAttribute('tabindex', '0');
+        row.onclick = () => selectTopic(t.id);
+        row.className = `w-full text-left px-gutter-md py-3 flex items-center justify-between gap-gutter-sm cursor-pointer transition-colors duration-state-change ease-state-change ${isActive ? 'bg-light-surface-container-low border-l-4 border-light-primary' : 'hover:bg-light-surface-container-low'}`;
+
+        let badgeClass = 'bg-light-surface-container text-light-on-surface-variant';
+        if (t.statusType === 'success') badgeClass = 'bg-success-container text-on-success-container';
+        if (t.statusType === 'warning') badgeClass = 'bg-warning-container text-on-warning-container';
+
+        row.innerHTML = `
+          <div class="flex flex-col gap-0.5 min-w-0 flex-1">
+            <div class="flex items-center gap-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">${t.code} · ${t.hours} сағ</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm px-2 py-0.5 rounded-full ${badgeClass} tabular-nums">${t.status}</span>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">${t.title}</span>
+          </div>
+          <div class="flex items-center gap-0.5 shrink-0">
+            <button type="button" onclick="moveTopic(${idx}, -1, event)" aria-label="${t.code} жоғары жылжыту" class="p-1 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-primary">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_upward</span>
+            </button>
+            <button type="button" onclick="moveTopic(${idx}, 1, event)" aria-label="${t.code} төмен жылжыту" class="p-1 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-primary">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_downward</span>
+            </button>
+            <button type="button" onclick="editTopicById(${t.id}, event)" aria-label="${t.code} өңдеу" class="p-1 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-primary">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">edit</span>
+            </button>
+          </div>
+        `;
+        list.appendChild(row);
+      });
+    }
+
+    function selectTopic(id) {
+      activeTopicId = id;
+      isCreatingNew = false;
+      const t = topics.find((item) => item.id === id);
+      if (!t) return;
+
+      document.getElementById('active-code').textContent = `${t.code} · ${t.hours} САҒАТ`;
+      document.getElementById('active-title').textContent = t.title;
+      document.getElementById('theory-content').textContent = t.theory;
+      document.getElementById('theory-shortcuts').textContent = t.shortcuts;
+      document.getElementById('theory-file-btn').textContent = t.theoryFile;
+      document.getElementById('practical-content').textContent = t.practical;
+      document.getElementById('practical-file-name').textContent = `Үлгі файл: ${t.practicalFile}`;
+
+      const badge = document.getElementById('active-status-badge');
+      badge.innerHTML = `<span data-design-text-token="label-md" class="font-label text-label-md">${t.status}</span>`;
+      if (t.statusType === 'success') {
+        badge.className = 'inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container tabular-nums';
+      } else if (t.statusType === 'warning') {
+        badge.className = 'inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container tabular-nums';
+      } else {
+        badge.className = 'inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-surface-container-high border border-light-outline-variant text-light-on-surface-variant tabular-nums';
+      }
+
+      if (!document.getElementById('teacher-editor-panel').classList.contains('hidden')) {
+        populateEditor(t);
+      }
+      renderCriteriaTable();
+      renderTopicList();
+    }
+
+    function getTopicCriteria(t) {
+      if (!t.criteria) {
+        t.criteria = [
+          { name: 'Геометрия және өлшем дәлдігі', desc: 'Нысан пропорциясы мен 1:1 масштабының сақталуы', points: 40 },
+          { name: 'Топология және модификаторлар', desc: 'Таза квад-тор (Quad Mesh) және дұрыс реттелген модификаторлар', points: 35 },
+          { name: 'Безендіру және файл тәртібі', desc: 'Outliner атаулары, жарық/рендер және .blend форматы', points: 25 }
+        ];
+      }
+      return t.criteria;
+    }
+
+    function renderCriteriaTable() {
+      const t = topics.find((item) => item.id === activeTopicId);
+      if (!t) return;
+      const criteria = getTopicCriteria(t);
+      const tbody = document.getElementById('criteria-tbody');
+      tbody.innerHTML = '';
+      let total = 0;
+
+      criteria.forEach((c, idx) => {
+        total += Number(c.points) || 0;
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td class="px-3 py-2 tabular-nums"><span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">${idx + 1}</span></td>
+          <td class="px-3 py-2">
+            <input type="text" value="${c.name}" aria-label="Критерий атауы ${idx + 1}" oninput="updateCriteriaField(${idx}, 'name', this.value)" class="w-full px-2 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-sm text-light-on-surface" />
+          </td>
+          <td class="px-3 py-2">
+            <input type="text" value="${c.desc}" aria-label="Критерий сипаттамасы ${idx + 1}" oninput="updateCriteriaField(${idx}, 'desc', this.value)" class="w-full px-2 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-sm text-light-on-surface-variant" />
+          </td>
+          <td class="px-3 py-2">
+            <input type="number" min="0" max="100" value="${c.points}" aria-label="Балл ${idx + 1}" oninput="updateCriteriaField(${idx}, 'points', this.value)" class="w-16 px-2 py-1 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-sm text-light-primary tabular-nums" />
+          </td>
+          <td class="px-3 py-2 text-center">
+            <button type="button" onclick="removeCriteriaRow(${idx})" aria-label="Критерийді өшіру" class="p-1 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-error">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">delete</span>
+            </button>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      document.getElementById('criteria-total-badge').textContent = `Барлығы: ${total} балл`;
+    }
+
+    function updateCriteriaField(idx, field, val) {
+      const t = topics.find((item) => item.id === activeTopicId);
+      if (!t) return;
+      const criteria = getTopicCriteria(t);
+      if (!criteria[idx]) return;
+      criteria[idx][field] = field === 'points' ? (parseInt(val, 10) || 0) : val;
+      if (field === 'points') {
+        const total = criteria.reduce((sum, item) => sum + (Number(item.points) || 0), 0);
+        document.getElementById('criteria-total-badge').textContent = `Барлығы: ${total} балл`;
+      }
+    }
+
+    function addCriteriaRow() {
+      const t = topics.find((item) => item.id === activeTopicId);
+      if (!t) return;
+      const criteria = getTopicCriteria(t);
+      criteria.push({ name: 'Жаңа критерий', desc: 'Орындалу талабы', points: 10 });
+      renderCriteriaTable();
+    }
+
+    function removeCriteriaRow(idx) {
+      const t = topics.find((item) => item.id === activeTopicId);
+      if (!t) return;
+      const criteria = getTopicCriteria(t);
+      criteria.splice(idx, 1);
+      renderCriteriaTable();
+    }
+
+    function populateEditor(t) {
+      document.getElementById('editor-heading').textContent = `${t.code} тақырыбын өңдеу`;
+      document.getElementById('edit-title-input').value = t.title;
+      document.getElementById('edit-hours-input').value = t.hours;
+      document.getElementById('edit-theory-input').value = t.theory;
+      document.getElementById('edit-practical-input').value = t.practical;
+      document.getElementById('edit-theory-file-label').textContent = `Ағымдағы файл: ${t.theoryFile}`;
+      document.getElementById('edit-practical-file-label').textContent = `Үлгі файл: ${t.practicalFile}`;
+    }
+
+    function toggleTeacherEditor() {
+      const panel = document.getElementById('teacher-editor-panel');
+      if (panel.classList.contains('hidden')) {
+        isCreatingNew = false;
+        const t = topics.find((item) => item.id === activeTopicId);
+        if (t) populateEditor(t);
+        panel.classList.remove('hidden');
+        panel.classList.add('flex');
+      } else {
+        closeTeacherEditor();
+      }
+    }
+
+    function openNewTopicEditor() {
+      isCreatingNew = true;
+      const panel = document.getElementById('teacher-editor-panel');
+      document.getElementById('editor-heading').textContent = `Жаңа тақырып қосу (Т-${topics.length + 1})`;
+      document.getElementById('edit-title-input').value = '';
+      document.getElementById('edit-hours-input').value = 2;
+      document.getElementById('edit-theory-input').value = '';
+      document.getElementById('edit-practical-input').value = '';
+      document.getElementById('edit-theory-file-label').textContent = 'Файл таңдалмаған';
+      document.getElementById('edit-practical-file-label').textContent = 'Үлгі файл таңдалмаған';
+      panel.classList.remove('hidden');
+      panel.classList.add('flex');
+    }
+
+    function closeTeacherEditor() {
+      const panel = document.getElementById('teacher-editor-panel');
+      panel.classList.add('hidden');
+      panel.classList.remove('flex');
+    }
+
+    function updateTheoryFileName(input) {
+      if (input.files && input.files[0]) {
+        pendingTheoryFile = input.files[0].name;
+        document.getElementById('edit-theory-file-label').textContent = `Жүктелді: ${pendingTheoryFile}`;
+      }
+    }
+
+    function updatePracticalFileName(input) {
+      if (input.files && input.files[0]) {
+        pendingPracticalFile = input.files[0].name;
+        document.getElementById('edit-practical-file-label').textContent = `Жүктелді: ${pendingPracticalFile}`;
+      }
+    }
+
+    function generateTheoryWithAI() {
+      const title = document.getElementById('edit-title-input').value.trim() || '3D модельдеу тақырыбы';
+      document.getElementById('edit-theory-input').value = `«${title}» тақырыбы бойынша теориялық негіздер:\n1. Негізгі ұғымдар мен Blender 4.2 құралдары.\n2. Жұмыс кеңістігіндегі дәл өлшемдер мен топология ережелері.\n3. Жиі кездесетін қателерді болдырмау және жылдам пернелерді тиімді қолдану.`;
+    }
+
+    function generatePracticalWithAI() {
+      const title = document.getElementById('edit-title-input').value.trim() || '3D модельдеу тақырыбы';
+      document.getElementById('edit-practical-input').value = `«${title}» бойынша практикалық тапсырма:\n- Blender ортасында жаңа сахна ашып, тақырыпқа сай базалық 3D модельді құрастырыңыз.\n- Масштабты (Ctrl+A -> Scale) және таза торды (Quad Mesh) сақтаңыз.\n- Дайын нәтижені .blend файлы мен 1920×1080 PNG рендері түрінде тапсырыңыз.`;
+    }
+
+    function saveTopicEdits() {
+      const title = document.getElementById('edit-title-input').value.trim() || 'Жаңа тақырып';
+      const hours = parseInt(document.getElementById('edit-hours-input').value, 10) || 2;
+      const theory = document.getElementById('edit-theory-input').value.trim() || 'Теориялық материал енгізілді.';
+      const practical = document.getElementById('edit-practical-input').value.trim() || 'Практикалық тапсырма шарты енгізілді.';
+
+      if (isCreatingNew) {
+        const newId = topics.length + 1;
+        const newTopic = {
+          id: newId,
+          code: `Т-${String(newId).padStart(2, '0')}`,
+          hours,
+          title,
+          status: 'Жаңа',
+          statusType: 'neutral',
+          shortcuts: 'Blender 4.2',
+          theoryFile: pendingTheoryFile || `T${newId}_Lekciya.pdf`,
+          practicalFile: pendingPracticalFile || `T${newId}_Task.blend`,
+          theory,
+          practical
+        };
+        topics.push(newTopic);
+        pendingTheoryFile = '';
+        pendingPracticalFile = '';
+        closeTeacherEditor();
+        selectTopic(newId);
+      } else {
+        const t = topics.find((item) => item.id === activeTopicId);
+        if (t) {
+          t.title = title;
+          t.hours = hours;
+          t.theory = theory;
+          t.practical = practical;
+          if (pendingTheoryFile) t.theoryFile = pendingTheoryFile;
+          if (pendingPracticalFile) t.practicalFile = pendingPracticalFile;
+        }
+        pendingTheoryFile = '';
+        pendingPracticalFile = '';
+        closeTeacherEditor();
+        selectTopic(activeTopicId);
+      }
+    }
+
+    function switchRole(role) {
+      currentRole = role;
+      const studentTab = document.getElementById('role-tab-student');
+      const teacherTab = document.getElementById('role-tab-teacher');
+      const activeClass = 'px-3 py-1 rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm transition-colors duration-state-change ease-state-change';
+      const inactiveClass = 'px-3 py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change';
+
+      const initials = document.getElementById('user-initials');
+      const userName = document.getElementById('user-name');
+      const userGroup = document.getElementById('user-group');
+      const addBtn = document.getElementById('add-topic-btn');
+      const editBtn = document.getElementById('edit-topic-btn');
+      const studentBox = document.getElementById('student-submission-box');
+      const teacherBox = document.getElementById('teacher-grading-box');
+
+      if (role === 'teacher') {
+        teacherTab.setAttribute('aria-selected', 'true');
+        teacherTab.setAttribute('tabindex', '0');
+        teacherTab.className = activeClass;
+        studentTab.setAttribute('aria-selected', 'false');
+        studentTab.setAttribute('tabindex', '-1');
+        studentTab.className = inactiveClass;
+
+        initials.textContent = 'МҚ';
+        userName.textContent = 'Мұрат Қайратұлы';
+        userGroup.textContent = 'Арнайы пән оқытушысы';
+
+        addBtn.classList.remove('hidden');
+        addBtn.classList.add('inline-flex');
+        editBtn.classList.remove('hidden');
+        editBtn.classList.add('inline-flex');
+        studentBox.classList.add('hidden');
+        teacherBox.classList.remove('hidden');
+        teacherBox.classList.add('flex');
+      } else {
+        studentTab.setAttribute('aria-selected', 'true');
+        studentTab.setAttribute('tabindex', '0');
+        studentTab.className = activeClass;
+        teacherTab.setAttribute('aria-selected', 'false');
+        teacherTab.setAttribute('tabindex', '-1');
+        teacherTab.className = inactiveClass;
+
+        initials.textContent = 'АС';
+        userName.textContent = 'Айдана Серікқызы';
+        userGroup.textContent = 'ВТ-21 тобы';
+
+        addBtn.classList.add('hidden');
+        addBtn.classList.remove('inline-flex');
+        editBtn.classList.add('hidden');
+        editBtn.classList.remove('inline-flex');
+        closeTeacherEditor();
+        teacherBox.classList.add('hidden');
+        teacherBox.classList.remove('flex');
+        studentBox.classList.remove('hidden');
+      }
+    }
+
+    function toggleAiGuide() {
+      const panel = document.getElementById('ai-guide-panel');
+      const t = topics.find((item) => item.id === activeTopicId);
+      if (panel.classList.contains('hidden')) {
+        if (t) {
+          document.getElementById('ai-guide-title').textContent = `ЖИ-көмекші: ${t.code} тапсырмасына нұсқаулық`;
+          document.getElementById('ai-guide-steps').innerHTML = `
+            <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface"><strong>1-қадам:</strong> ${t.practicalFile} үлгі файлын ашып, негізгі пернелерді (${t.shortcuts}) дайындаңыз.</li>
+            <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface"><strong>2-қадам:</strong> ${t.practical}</li>
+            <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface"><strong>3-қадам:</strong> Outliner панелінде нысандарды реттеп, Ctrl + S арқылы сақтаңыз.</li>
+          `;
+        }
+        panel.classList.remove('hidden');
+        panel.classList.add('flex');
+      } else {
+        panel.classList.add('hidden');
+        panel.classList.remove('flex');
+      }
+    }
+
+    function askAiQuestion() {
+      const input = document.getElementById('ai-question-input');
+      const q = input.value.trim();
+      const box = document.getElementById('ai-custom-answer');
+      const text = document.getElementById('ai-custom-answer-text');
+      const t = topics.find((item) => item.id === activeTopicId);
+      if (!q) return;
+      text.textContent = `«${q}» сұрағы бойынша кеңес (${t ? t.code : 'Т-01'}): Edit Mode режимінде (${t ? t.shortcuts : 'Tab'}) қажетті элементтерді таңдап, модификаторлар мен масштабтауды (Ctrl+A -> Scale) тексеріңіз.`;
+      box.classList.remove('hidden');
+      input.value = '';
+    }
+
+    function toggleGameBuilder() {
+      const panel = document.getElementById('game-builder-panel');
+      if (panel.classList.contains('hidden')) {
+        panel.classList.remove('hidden');
+        panel.classList.add('flex');
+      } else {
+        panel.classList.add('hidden');
+        panel.classList.remove('flex');
+      }
+    }
+
+    function addInteractiveGame() {
+      const type = document.getElementById('game-type-select').value;
+      const title = document.getElementById('game-title-input').value.trim() || 'Жаңа интерактивті тапсырма';
+      const q = document.getElementById('game-question-input').value.trim() || 'Тапсырма шарты қосылды';
+      const ans = document.getElementById('game-answer-input').value.trim() || 'Blender 4.2';
+
+      const list = document.getElementById('interactive-games-list');
+      const card = document.createElement('div');
+      card.className = 'h-full flex flex-col justify-between gap-gutter-sm p-gutter-md rounded bg-light-surface-container-low border border-light-primary';
+      card.innerHTML = `
+        <div class="flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">${type.toUpperCase()}</span>
+          <h4 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">${title}</h4>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">${q} (Жауабы: ${ans})</p>
+        </div>
+        <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Жаңа қосылды</span>
+          <button type="button" onclick="alert('${title} — ойыны іске қосылды!')" class="text-light-primary hover:underline">
+            <span data-design-text-token="label-md" class="font-label text-label-md whitespace-nowrap">Ойнап көру</span>
+          </button>
+        </div>
+      `;
+      list.appendChild(card);
+
+      document.getElementById('game-title-input').value = '';
+      document.getElementById('game-question-input').value = '';
+      document.getElementById('game-answer-input').value = '';
+      toggleGameBuilder();
+    }
+
+    const TEACHER_PIN = '1234';
+    let isGradingUnlocked = false;
+
+    function unlockGrading() {
+      const pinInput = document.getElementById('grading-pin-input');
+      const err = document.getElementById('grading-pin-error');
+      if (pinInput.value.trim() === TEACHER_PIN) {
+        isGradingUnlocked = true;
+        err.classList.add('hidden');
+        document.getElementById('grading-locked-bar').classList.add('hidden');
+        const unlocked = document.getElementById('grading-unlocked-content');
+        unlocked.classList.remove('hidden');
+        unlocked.classList.add('flex');
+        document.getElementById('grading-lock-icon').textContent = 'lock_open';
+        document.getElementById('grading-lock-label').textContent = 'Бағалауды жасыру';
+        pinInput.value = '';
+      } else {
+        err.classList.remove('hidden');
+      }
+    }
+
+    function lockGrading() {
+      isGradingUnlocked = false;
+      const unlocked = document.getElementById('grading-unlocked-content');
+      unlocked.classList.add('hidden');
+      unlocked.classList.remove('flex');
+      document.getElementById('grading-locked-bar').classList.remove('hidden');
+      document.getElementById('grading-lock-icon').textContent = 'lock';
+      document.getElementById('grading-lock-label').textContent = 'Бағалауды ашу';
+    }
+
+    function toggleGradingVisibility() {
+      if (isGradingUnlocked) {
+        lockGrading();
+      } else {
+        const box = document.getElementById('teacher-grading-box');
+        box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        document.getElementById('grading-pin-input').focus();
+      }
+    }
+
+    // Initialize with Topic 1
+    renderTopicList();
+    selectTopic(1);
+  </script>
+
+
+</body></html>

@@ -1,0 +1,8 @@
+{
+  "name": "БПТК 3D Модельдеу — Бірыңғай оқу кеңістігі",
+  "description": "Бейнеу политехникалық колледжінің «Үшөлшемді объекттерді модельдеу» пәніне арналған Blender 4.2 LTS оқу-практикалық және бағалау платформасы (24 тақырып · 48 сағат).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
